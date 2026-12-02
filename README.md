@@ -130,6 +130,8 @@ o https://castbox.fm/channel/Mowz-Podcast-id2716564?nojump=1
 <br>
 •	Figma (Cross-platform)
 <br>
+•	Kite (Browser, Mac and windows) - https://kite.new/
+<br>
 •	Sketch (Mac)
 <br>
 •	Invision studio (Mac and windows)
